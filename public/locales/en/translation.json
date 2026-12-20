@@ -115,7 +115,7 @@
   "inputFooter": {
     "clear": "Clear",
     "copyToClipboard": "Copy to clipboard",
-    "importFromFile": "Import from file"
+    "importFromFile": "Select files"
   },
   "list": {
     "group": {
@@ -136,6 +136,7 @@
   },
   "navbar": {
     "buyMeACoffee": "Buy me a coffee",
+    "helpTranslate": "Help translate",
     "hireMe": "Hire me",
     "home": "Home",
     "tools": "Tools"
@@ -242,8 +243,11 @@
   },
   "toolMultipleInput": {
     "deleteFile": "Delete file",
+    "dropFilesHere": "Drop your files here",
     "inputTitle": "Input {{type}}",
-    "noFilesSelected": "No files selected"
+    "invalidFileType": "Invalid file type. Please select files of a supported type.",
+    "noFilesSelected": "No files selected",
+    "selectFilesDescription": "Click here to select files from your device, or drag and drop files here"
   },
   "toolOptions": {
     "title": "Tool options"

@@ -174,7 +174,27 @@ const Navbar: React.FC<NavbarProps> = ({
             {t('navbar.hireMe')}
           </Button>
         ]
-      : [])
+      : []),
+    <Button
+      key="translate"
+      onClick={() => {
+        window.open(
+          'https://www.locize.app/register?invitation=YOIH0Dyz3KHh3uQFCGYe9v1QOUoq8W5ySgmlwjX9cSypeJmt8F40brDtVbXb71fK',
+          '_blank'
+        );
+      }}
+      sx={{ borderRadius: '100px' }}
+      variant={'contained'}
+      startIcon={
+        <Icon
+          style={{ cursor: 'pointer' }}
+          fontSize={25}
+          icon={'ix:language-filled'}
+        />
+      }
+    >
+      {t('navbar.helpTranslate')}
+    </Button>
   ];
   const drawerList = (
     <List>
@@ -186,8 +206,8 @@ const Navbar: React.FC<NavbarProps> = ({
           <ListItemText primary={navItem.label} />
         </ListItemButton>
       ))}
-      {buttons.map((button) => (
-        <ListItem>{button}</ListItem>
+      {buttons.map((button, index) => (
+        <ListItem key={index}>{button}</ListItem>
       ))}
     </List>
   );
